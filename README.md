@@ -1,3 +1,8 @@
+> # ⚠️ This repository has moved
+>
+> **SlackMap now lives in the ISA monorepo: [International-Slackline-Association/isa/slackmap](https://github.com/International-Slackline-Association/isa/tree/main/slackmap).**
+> This repository is archived and no longer maintained.
+
 <div align="center">
     <img alt="Slackmap Logo" src="https://slackmap.com/images/slackmapLogo.png">
 </div>
